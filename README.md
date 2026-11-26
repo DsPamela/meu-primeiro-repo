@@ -1,1 +1,2 @@
-# meu-primeiro-repo
+# Pamela Larissa de Lima Ribeiro
+# Developer
