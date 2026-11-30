@@ -1,2 +1,2 @@
-# Pamela Larissa de Lima Ribeiro
+# Pamela Ribeiro
 # Developer
